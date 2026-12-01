@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMBasilisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMBasilisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryBasilispM</module>
+        <module>../TempBaseJavaLibraryBasilispM</module>
+        
+        <module>../../allbinary_src/LogBasilispM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcBasilispM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryBasilispM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryBasilispM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryBasilispM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryBasilispM</module>
+
+        <module>../ExceptionHTMLJavaLibraryBasilispM</module>
+        <module>../J2MEExceptionLibraryBasilispM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryBasilispM</module>
+        <module>../J2MEUtilJavaLibraryBasilispM</module>
+        <module>../J2MEColorJavaLibraryBasilispM</module>
+        <module>../EventJ2MELibraryBasilispM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryBasilispM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryBasilispM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryBasilispM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryBasilispM</module>-->
+        <module>../logging/LoggingNoneBasilispM</module>
+        <module>../logging/LoggingJ2MEAllBasilispM</module>
+        <module>../logging/LoggingJ2MEExceptionBasilispM</module>
+        <!--<module>../logging/LoggingAndroidAllBasilispM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionBasilispM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryBasilispM</module>
+        
+        <module>../lib/BaseMathLibraryBasilispM</module>
+        <module>../lib/BasicMathLibraryBasilispM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryBasilispM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryBasilispM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryBasilispM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryBasilispM</module>
+        <module>../time/TimeJavaLibraryBasilispM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryBasilispM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryBasilispM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryBasilispM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryBasilispM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryBasilispM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOBasilispM</module>
+
+        <module>../lib/TrigBaseLibraryBasilispM</module>
+
+    </modules>
+
+</project>
+

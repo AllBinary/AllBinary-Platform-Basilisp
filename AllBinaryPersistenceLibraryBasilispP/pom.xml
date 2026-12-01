@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPBasilisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPBasilisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryBasilispM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryBasilispM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryBasilispM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryBasilispM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryBasilispM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryBasilispM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryBasilispM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryBasilispM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryBasilispM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryBasilispM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryBasilispM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryBasilispM</module>-->
+        <module>../j2me/PCResourceLibraryBasilispM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryBasilispM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryBasilispM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryBasilispM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryBasilispM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryBasilispM</module>
+        -->
+    </modules>
+
+</project>
+

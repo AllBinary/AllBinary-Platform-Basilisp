@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMBasilisp</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMBasilisp</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryBasilispM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryBasilispM</module>
+        <!--
+        <module>../../../../working_thirdpartybasilisp/security/BouncyCastleDESJavaLibraryBasilispM</module>
+        <module>../../../../working_thirdpartybasilisp/communication/XmlRpc/XmlRpcJavaLibraryBasilispM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryBasilispM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryBasilispM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryBasilispM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryBasilispM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryBasilispM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryBasilispM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryBasilispM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryBasilispM</module>
+
+        <module>../../DebugJavaLibraryBasilispM</module>             
+        <module>../../ResourceLibraryBasilispM</module>
+        <module>../../ResourceJ2MEJavaLibraryBasilispM</module>
+        <!--<module>../../AndroidResourceLibraryBasilispM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryBasilispM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryBasilispM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryBasilispM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryBasilispM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryBasilispM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryBasilispM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryBasilispM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryBasilispM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryBasilispM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryBasilispM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryBasilispM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryBasilispM</module>
+
+        <module>../../games/GameInputLibraryBasilispM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryBasilispM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryBasilispM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryBasilispM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryBasilispM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryBasilispM</module>   
+        <module>../../games/GameConfigurationJavaLibraryBasilispM</module>
+
+        <module>../../games/GameIntermissionLibraryBasilispM</module>
+
+        <module>../../GroupLibraryBasilispM</module>
+
+        <module>../../input/NoSensorJavaLibraryBasilispM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryBasilispM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryBasilispM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryBasilispM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryBasilispM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryBasilispM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryBasilispM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryBasilispM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryBasilispM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryBasilispM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryBasilispM</module>
+        <module>../../input/MotionGestureJavaLibraryBasilispM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryBasilispM</module>
+
+        <module>../../games/GameInputPersistanceLibraryBasilispM</module>
+        <module>../../games/GameInputNoPersistanceLibraryBasilispM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryBasilispM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryBasilispM</module>
+        <module>../../input/NoGyroSensorJavaLibraryBasilispM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryBasilispM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryBasilispM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryBasilispM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryBasilispM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryBasilispM</module>
+        <module>../../media/sound/SoundJ2MELibraryBasilispM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryBasilispM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryBasilispM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryBasilispM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryBasilispM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryBasilispM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryBasilispM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryBasilispM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryBasilispM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryBasilispM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryBasilispM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryBasilispM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryBasilispM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryBasilispM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryBasilispM</module>
+        <module>../../games/GameResourceJavaLibraryBasilispM</module>
+        <module>../../games/GameSoundsJavaLibraryBasilispM</module>
+
+        <module>../../input/TouchInputLibraryBasilispP</module>
+
+        <module>../../media/MediaDataBasilispM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryBasilispM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryBasilispM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryBasilispM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryBasilispM</module>
+
+        <module>../../FullScreenNoneJavaLibraryBasilispM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryBasilispM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryBasilispM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryBasilispM</module>
+
+        <module>../../lib/TrigJ2MELibraryBasilispM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryBasilispM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryBasilispM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryBasilispM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryBasilispM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryBasilispM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryBasilispM</module>
+
+        <module>../GameNotificationJavaLibraryBasilispM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryBasilispM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryBasilispM</module>
+        <module>../SWTJavaLibraryBasilispM</module>
+        <module>../GameJ2MELibraryBasilispM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOBasilispM</module>
+        -->
+    
+    </modules>
+
+</project>
+

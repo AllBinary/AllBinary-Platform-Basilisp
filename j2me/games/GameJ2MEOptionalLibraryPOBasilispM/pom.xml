@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMBasilisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMBasilisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <module>../../ProgressLazyJ2MEJavaLibraryBasilispM</module>
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryBasilispM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryBasilispM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryBasilispM</module>
+                <module>../../games/GameScoresLocalLibraryBasilispM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryBasilispM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryBasilispM</module>-->
+        <module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryBasilispM</module>
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryBasilispM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryBasilispM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryBasilispM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryBasilispM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryBasilispM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryBasilispM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workbasilisp/j2me/media/graphics/FormJMEJavaLibraryBasilispM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workbasilisp/j2me/media/graphics/FormJSEJavaLibraryBasilispM</module>
+        -->
+
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBasilispM</module>
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryBasilispM</module>-->
+        <module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryBasilispM</module>
+
+        <!--
+                <module>../../../../workbasilisp/j2me/ScreenCaptureAndroidJavaLibraryBasilispM</module>
+        -->
+    </modules>
+
+</project>
+

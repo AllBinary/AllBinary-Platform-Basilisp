@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPBasilisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPBasilisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryBasilispP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryBasilispM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryBasilispM</module>        
+
+        <module>../data/DataTableInterfacesBasilispM</module>
+        
+        <module>../QueueJavaLibraryBasilispM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryBasilispM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryBasilispM</module>
+
+        <module>../JavaUtilLibraryBasilispM</module>
+        <module>../NullInitInfoJavaLibraryBasilispM</module>        
+        <module>../InitInfoJavaLibraryBasilispM</module>
+        <module>../PreLoaderHttpJavaLibraryBasilispM</module>
+        
+        <module>../TagsBaseJavaLibraryBasilispM</module>
+        <module>../CustomLoaderJavaLibraryBasilispM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryBasilispM</module>
+        <module>../logic/data/file/FileJavaLibraryBasilispM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryBasilispM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryBasilispM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryBasilispM</module>
+
+        <module>../VisualStyleJavaLibraryBasilispM</module>
+
+        <module>../ConfigurationJavaLibraryBasilispM</module>
+
+        <module>../VisualTransformBaseJavaLibraryBasilispM</module>
+
+        <module>../CategoryBaseJavaLibraryBasilispM</module>
+        <module>../CategoryJavaLibraryBasilispM</module>
+
+        <module>../UserJavaLibraryBasilispM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryBasilispM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryBasilispM</module>
+        <module>../PaymentGatewayJavaLibraryBasilispM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryBasilispM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryBasilispM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryBasilispM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryBasilispM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryBasilispM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryBasilispM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryBasilispM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryBasilispM</module>
+        <module>../data/EntityVisualTransformJavaLibraryBasilispM</module>
+        <module>../data/EntityUserJavaLibraryBasilispM</module>
+        <module>../data/EntityWorkflowJavaLibraryBasilispM</module>
+
+        <module>../SMTPConfigurationJavaLibraryBasilispM</module>
+        <module>../SMTPBaseJavaLibraryBasilispM</module>
+
+        <module>../VisualTransformJavaLibraryBasilispM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryBasilispM</module>
+        <module>../GatewayJavaLibraryBasilispM</module>
+        
+        <module>../WorkflowBaseJavaLibraryBasilispM</module>
+        <module>../WorkflowJavaLibraryBasilispM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryBasilispM</module>
+        <module>../BlisketPreVOJavaLibraryBasilispM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryBasilispM</module>
+
+        <module>../UserCommerceJavaLibraryBasilispM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryBasilispM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryBasilispM</module>
+        <module>../BlisketBaseJavaLibraryBasilispM</module>
+
+        <module>../logging/LoggingGAEAllBasilispM</module>
+        <module>../BlisketJavaLibraryBasilispM</module>
+        
+    </modules>
+
+</project>
+
