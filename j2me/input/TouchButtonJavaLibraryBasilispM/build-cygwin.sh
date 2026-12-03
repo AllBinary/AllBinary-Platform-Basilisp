@@ -7,6 +7,9 @@
 # unresolved symbol or a missing var of a declared namespace fails it), the dependencies are loaded and every static
 # initializer of this project runs. Only this project's errors fail it (a class of an optional dependency, which Maven
 # does not add transitively, gets stubs like Clojure). This project's sources are written to <output>/src.
+# Tier 3: an exception a static initializer leaves is reported ("Basilisp static initializer X left exception <class>",
+# every such line is echoed to the Maven log) and reset, not an error; the check fails when the final count line
+# "Basilisp static initializers run: N (K left an exception)" is missing.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The compiler is python.exe (BASILISP_PYTHON in the environment overrides it); the flags are the folder Basilisp is
 # installed in (pip --target), given to Python as PYTHONPATH.
@@ -58,8 +61,12 @@ status=$?
 # Windows Python writes CRLF line ends
 output="$(printf %s "$output" | tr -d '\r')"
 echo "$output" | grep -E '^jcheck' | head -200
+# Every exception a static initializer left (reported and reset, Tier 3) reaches the Maven log, then the count line
+echo "$output" | grep -E '^Basilisp static initializer .* left exception '
+counted="$(echo "$output" | grep -E '^Basilisp static initializers run: [0-9]+ \([0-9]+ left an exception\)$' | tail -1)"
+echo "${counted:-Basilisp static initializer count line missing}"
 summary="$(echo "$output" | grep -E '^jcheck errors: ' | tail -1)"
-if [ "$status" = "0" ] && [ "$summary" = "jcheck errors: 0" ]; then
+if [ "$status" = "0" ] && [ "$summary" = "jcheck errors: 0" ] && [ -n "$counted" ]; then
     echo "Basilisp checked: $artifact ($files files)"
     exit 0
 fi

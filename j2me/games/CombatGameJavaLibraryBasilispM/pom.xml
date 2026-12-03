@@ -323,6 +323,312 @@
         </dependency>
         -->
 
+        <!-- Basilisp (as GNU Awk): AbPathData of LogJ2SEJavaLibraryBasilisp (getNameFromPath, getExtension, getExtensionIndex) is used by AbFilePath of BasePreloaderFileJavaLibraryBasilisp, which has it as an optional dependency (not transitive); the AbPathData of LogJ2MEJavaLibraryBasilisp lacks those methods, so the strict check reports them unresolved without it -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): ABCustomForm of NullCustomUIJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): ABCustomGaugeItem of NullCustomUIPreJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): AboutCommandProcessor of J2MEForJ2MEJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): AllBinaryMediaManager of NotDeviceSpecificNoMediaMIDP1LibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): AllBinarySensorManager of NoSensorJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSensorJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): CommandForm of FormJMEJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FormJMEJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): CompleteMotionGestureInputToGameMotionGestureInput of NoTouchButtonJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoTouchButtonJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): DebugFactory of DebugJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>DebugJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): AccelerometerSensorFactory of NoGyroSensorJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoGyroSensorJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): EndGameInfo of GameLicensingOnlyDemoJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingOnlyDemoJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): GameStatisticsFactory of ApplicationStatisticsJ2MELibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): HardwareFactory of NoHardwareJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): HighScore of GameScoresBaseJ2MELibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameScoresBaseJ2MELibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): ImageCache of ImageCacheJ2MEJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): ItemColorFactory of J2MEWindowingJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEWindowingJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): J2SEMath of J2MEOnlyJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): KeyValuePersistance of GameConfigurationJ2MEJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): GDResources of GameResourceNoneJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): LicenseInitInfoUtil of FileLicenseInitInfoJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileLicenseInitInfoJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): MultiPlayerGameFeatureFactory of AllBinaryGameClientBaseNullJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game.multiplayer</groupId>
+            <artifactId>AllBinaryGameClientBaseNullJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): NullThread of ThreadJ2MELibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): OpenGLImageSpecificFactory of OpenGLESBaseJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): OperatingSystemFactory of NoSystemJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): PCKeyFactory of GameInputPCJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): PersistentInputMapping of GameInputPersistanceLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPersistanceLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): ResourceUtil of PCResourceLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): SWTUtil of NoSWTJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSWTJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): ScreenCaptureFactory of ScreenCaptureNoneJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ScreenCaptureNoneJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): BouncyCastleProvider of YourSecurityJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>YourSecurityJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): DataOutputStreamFactory of FileJ2SEJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileJ2SEJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): NullGL10 of OpenGLNoneJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): TouchJ2ME of TouchJ2MENoneJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Basilisp (as GNU Awk): URLGLOBALS of BasePreloaderFileJavaLibraryBasilisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Basilisp check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BasePreloaderFileJavaLibraryBasilisp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
