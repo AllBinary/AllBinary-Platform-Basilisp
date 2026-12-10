@@ -56,6 +56,18 @@ if [ -d "$dependency_dir/src" ]; then
 fi
 cp -R "$source_dir/." "$short_tree/project/"
 
+# Tier 3 speed (2026-12-09): the dependency and runtime files are loaded through jcheck.lpy's bytecode cache
+# (BASILISP_JCHECK_CACHE, keyed by the SHA-256 of each file plus the Python and Basilisp versions and every runtime file;
+# project files are always compiled) in cygwin /tmp/basilisp-jcheck-cache. BASILISP_CACHE=false turns it off; a
+# BASILISP_JCHECK_CACHE given in the environment is used as it is.
+if [ -z "${BASILISP_JCHECK_CACHE+x}" ]; then
+    if [ "${BASILISP_CACHE:-true}" = "false" ]; then
+        export BASILISP_JCHECK_CACHE=""
+    else
+        mkdir -p /tmp/basilisp-jcheck-cache
+        export BASILISP_JCHECK_CACHE="$(cygpath -w /tmp/basilisp-jcheck-cache)"
+    fi
+fi
 output="$(PYTHONPATH="$basilisp_home" PYTHONDONTWRITEBYTECODE=1 "$compiler" -c "import sys; from basilisp.cli import invoke_cli; invoke_cli(sys.argv[1:])" run "$(cygpath -w "$jcheck")" "$(cygpath -w "$short_tree/runtime")" "$(cygpath -w "$short_tree/dependencies")" "$(cygpath -w "$short_tree/project")" 2>&1 < /dev/null)"
 status=$?
 # Windows Python writes CRLF line ends
