@@ -438,9 +438,14 @@
 
     
 (defn jm_close_0 [this]
-  (let []
+  (let [ l_popupMenuInputProcessor (volatile! nil)]
         (JR/invoke (JR/fget this :basicMotionGesturesHandler) :jm_removeListener_1 (JR/fget this :menuInputProcessor))
         (JR/invoke (JR/fget this :gameKeyEventHandler) :jm_removeListener_1 (JR/fget this :menuInputProcessor))
+        (vreset! l_popupMenuInputProcessor (JR/invoke this :jm_getPopupMenuInputProcessor_0))
+        (if (not (JR/eq @l_popupMenuInputProcessor (JR/fget this :menuInputProcessor)))
+            (do
+            (JR/invoke (JR/fget this :basicMotionGesturesHandler) :jm_removeListener_1 @l_popupMenuInputProcessor)
+            (JR/invoke (JR/fget this :gameKeyEventHandler) :jm_removeListener_1 @l_popupMenuInputProcessor)))
         (JR/invoke (JR/fget this :primaryPlayerQueue) :jm_clear_0)
         (JR/invoke (JR/fget this :secondaryPlayerQueue) :jm_clear_0)))
 
@@ -1564,6 +1569,5 @@
 (defn jm_isPaused_0 [this]
   (let []
         (JR/invoke-super 'RunnableCanvas this :jm_isPaused_0)))
-
 
 
