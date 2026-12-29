@@ -114,7 +114,7 @@
   (JR/fdefault this :BACK_SPACE nil)
     (JR/fset this :keyEventWrapper (JR/scall 'ABKeyEventWrapper :jm_getInstance_0))
     (JR/fset this :UNKNOWN (PCGameKey/jnew_2 (JR/fget (JR/fget this :keyEventWrapper) :VK_UNDEFINED) "UNKNOWN"))
-    (JR/fset this :ENTER (PCGameKey/jnew_2 5 "Enter"))
+    (JR/fset this :ENTER (PCGameKey/jnew_2 (JR/fget (JR/fget this :keyEventWrapper) :VK_ENTER) "Enter"))
     (JR/fset this :_A (PCGameKey/jnew_2 (JR/fget (JR/fget this :keyEventWrapper) :VK_A) "A"))
     (JR/fset this :_B (PCGameKey/jnew_2 (JR/fget (JR/fget this :keyEventWrapper) :VK_B) "B"))
     (JR/fset this :_C (PCGameKey/jnew_2 (JR/fget (JR/fget this :keyEventWrapper) :VK_C) "C"))
