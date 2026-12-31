@@ -40,11 +40,7 @@
 
     
 (defn jm_isCollidable_1 [this p_layerInterface]
-  (let [ l_layerInterface p_layerInterface](JR/method
-        (if (not (JR/eq (JR/fget this :sourceLayerInterface) l_layerInterface))
-            (do
-            (JR/jreturn true)))
-        false)))
+  (let [ l_layerInterface p_layerInterface] (if (not (JR/eq (JR/fget this :sourceLayerInterface) l_layerInterface)) true false)))
 (JR/signature 'SourceCollisionHelper :jm_isCollidable_1 "Lorg/allbinary/game/layer/CollidableCompositeLayer;" 'jm_isCollidable_1)
 
 

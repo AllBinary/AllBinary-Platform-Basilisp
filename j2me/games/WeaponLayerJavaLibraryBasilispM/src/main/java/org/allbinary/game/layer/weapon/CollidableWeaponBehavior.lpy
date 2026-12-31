@@ -64,13 +64,7 @@
 
     
 (defn jm_isCollision_2 [this p_ownerLayer p_collisionLayer]
-  (let [ l_ownerLayer p_ownerLayer l_collisionLayer p_collisionLayer](JR/method
-        (if (JR/invoke (JR/fget this :collisionHelper) :jm_isCollidable_1 l_collisionLayer)
-            (do
-            (if (not (JR/eq (JR/aget* (JR/invoke l_ownerLayer :jm_getGroupInterface_0) 0) (JR/aget* (JR/invoke l_collisionLayer :jm_getGroupInterface_0) 0)))
-                (do
-                (JR/jreturn (JR/invoke-super 'CollidableDestroyableDamageableBehavior this :jm_isCollision_2 l_ownerLayer l_collisionLayer))))))
-        false)))
+  (let [ l_ownerLayer p_ownerLayer l_collisionLayer p_collisionLayer] (if (and (JR/invoke (JR/fget this :collisionHelper) :jm_isCollidable_1 l_collisionLayer) (not (JR/eq (JR/aget* (JR/invoke l_ownerLayer :jm_getGroupInterface_0) 0) (JR/aget* (JR/invoke l_collisionLayer :jm_getGroupInterface_0) 0))) ) (JR/invoke-super 'CollidableDestroyableDamageableBehavior this :jm_isCollision_2 l_ownerLayer l_collisionLayer) false)))
 (JR/signature 'CollidableWeaponBehavior :jm_isCollision_2 "Lorg/allbinary/game/layer/CollidableCompositeLayer;Lorg/allbinary/game/layer/CollidableCompositeLayer;" 'jm_isCollision_2)
 
     
