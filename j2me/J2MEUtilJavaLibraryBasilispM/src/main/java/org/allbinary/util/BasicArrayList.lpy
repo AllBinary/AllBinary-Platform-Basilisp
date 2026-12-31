@@ -177,21 +177,7 @@
 
     
 (defn jm_indexOf_1 [this p_anyType]
-  (let [ l_anyType p_anyType l_i (volatile! nil)](JR/method
-        (if (nil? l_anyType)
-            (do
-            (do (vreset! l_i 0)
-                (JR/jfor false false (< @l_i (JR/fget this :currentIndex)) (do (JR/vinc l_i 1 :int false))
-                (if (nil? (JR/aget* (JR/fget this :objectArray) @l_i))
-                    (do
-                    (JR/jreturn @l_i))))))
-            (do
-            (do (vreset! l_i 0)
-                (JR/jfor false false (< @l_i (JR/fget this :currentIndex)) (do (JR/vinc l_i 1 :int false))
-                (if (JR/invoke l_anyType :jm_equals_1 (JR/aget* (JR/fget this :objectArray) @l_i))
-                    (do
-                    (JR/jreturn @l_i)))))))
-        (unchecked-int (unchecked-negate (JR/c2i 1))))))
+  (let [ l_anyType p_anyType l_i (volatile! nil)](JR/array-index-of this :objectArray :currentIndex l_anyType)))
 (JR/signature 'BasicArrayList :jm_indexOf_1 "Ljava/lang/Object;" 'jm_indexOf_1)
 
     
